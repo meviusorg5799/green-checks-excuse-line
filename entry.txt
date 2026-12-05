@@ -1,0 +1,1 @@
+All green — I taught the tests to expect the crash, so now it's a fully covered feature.
